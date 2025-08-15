@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos partenaires - Immobilier</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome icônes nataoko en ligne-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Added hero section with background image and title -->
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>Nos partenaires</h1>
+            <p>Découvrez nos professionnels de confiance pour vous accompagner</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Added search and filter section -->
+        <div class="search-filter-section">
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Rechercher un partenaire par nom ou ville...">
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="notaire">Notaires</button>
+                <button class="filter-btn" data-filter="avocat">Avocats</button>
+                <button class="filter-btn" data-filter="huissier">Huissiers</button>
+                <button class="filter-btn" data-filter="geometre">Géomètres</button>
+                <button class="filter-btn" data-filter="expert">Experts immobiliers</button>
+            </div>
+        </div>
+
+        <!--Partenaires recommandés -->
+        <h2>Partenaires recommandés</h2>
+        <div class="partners-grid" id="recommendedPartners">
+            <div class="partner-card" data-type="notaire" data-name="Jean Dupont" data-city="Paris" data-email="jean.dupont@notaires.fr" data-phone="+33 1 23 45 67 89">
+                <div class="partner-header">
+                    <!-- Partner photo removed for privacy - avatar initials used instead -->
+                    <div class="avatar" aria-hidden="true"></div>
+                    <div>
+                        <h4>Me Jean Dupont</h4>
+                        <p class="partner-role">Notaire associé</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.9</p>
+                    </div>
+                </div>
+                <p class="partner-details"><i class="fas fa-map-marker-alt"></i> 123 Avenue des Champs-Élysées, 75008
+                    Paris</p>
+                <p class="partner-details"><i class="fas fa-phone"></i> +33 1 23 45 67 89</p>
+                <div class="partner-definition">
+                    <p><strong>Notaire :</strong> Officier public qui authentifie les actes, conseille les parties et garantit la sécurité juridique des transactions immobilières.</p>
+                </div>
+                <div class="partner-actions">
+                    <button class="contact-btn">Contacter</button>
+                    <button class="profile-btn">Voir le profil</button>
+                </div>
+            </div>
+
+            <div class="partner-card" data-type="avocat" data-name="Pierre Leroy" data-city="Marseille" data-email="pierre.leroy@avocat.fr" data-phone="+33 4 91 23 45 67">
+                <div class="partner-header">
+                    <!-- Partner photo removed for privacy - avatar initials used instead -->
+                    <div class="avatar" aria-hidden="true"></div>
+                    <div>
+                        <h4>Me Pierre Leroy</h4>
+                        <p class="partner-role">Avocat spécialisé</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.8</p>
+                    </div>
+                </div>
+                <p class="partner-details"><i class="fas fa-map-marker-alt"></i> 28 Rue Paradis, 13001 Marseille</p>
+                <p class="partner-details"><i class="fas fa-phone"></i> +33 4 91 23 45 67</p>
+                <div class="partner-definition">
+                    <p><strong>Avocat :</strong> Spécialisé en droit immobilier, il vous accompagne dans vos litiges, rédige vos contrats et vous conseille sur tous les aspects juridiques.</p>
+                </div>
+                <div class="partner-actions">
+                    <button class="contact-btn">Contacter</button>
+                    <button class="profile-btn">Voir le profil</button>
+                </div>
+            </div>
+
+            <div class="partner-card" data-type="geometre" data-name="Antoine Moreau" data-city="Bordeaux" data-email="antoine.moreau@geometre.fr" data-phone="+33 5 56 12 34 56">
+                <div class="partner-header">
+                    <!-- Partner photo removed for privacy - avatar initials used instead -->
+                    <div class="avatar" aria-hidden="true"></div>
+                    <div>
+                        <h4>Antoine Moreau</h4>
+                        <p class="partner-role">Géomètre expert</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.9</p>
+                    </div>
+                </div>
+                <p class="partner-details"><i class="fas fa-map-marker-alt"></i> 15 Cours de l'Intendance, 33000 Bordeaux</p>
+                <p class="partner-details"><i class="fas fa-phone"></i> +33 5 56 12 34 56</p>
+                <div class="partner-definition">
+                    <p><strong>Géomètre expert :</strong> Spécialiste de la mesure et de la délimitation des propriétés foncières, il établit les plans de bornage et divisions de terrains.</p>
+                </div>
+                <div class="partner-actions">
+                    <button class="contact-btn">Contacter</button>
+                    <button class="profile-btn">Voir le profil</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Types de partenaires -->
+        <h2>Nos types de partenaires</h2>
+        <div class="type-grid">
+            <div class="type-card">
+                <h4>Notaire</h4>
+                <p>Le notaire est un officier public ministériel nommé par le garde des Sceaux. Il authentifie les actes et contrats, conseille les parties et garantit la sécurité juridique des transactions immobilières.</p>
+                <a href="#">Voir les notaires →</a>
+            </div>
+            <div class="type-card">
+                <h4>Avocat</h4>
+                <p>L'avocat spécialisé en droit immobilier vous accompagne dans vos litiges, rédige vos contrats et vous conseille sur tous les aspects juridiques de vos projets immobiliers.</p>
+                <a href="#">Voir les avocats →</a>
+            </div>
+            <div class="type-card">
+                <h4>Huissier</h4>
+                <p>L'huissier de justice intervient pour les constats, significations, saisies et exécutions forcées. Il assure l'exécution des décisions de justice en matière immobilière.</p>
+                <a href="#">Voir les huissiers →</a>
+            </div>
+            <div class="type-card">
+                <h4>Géomètre expert</h4>
+                <p>Le géomètre expert mesure, délimite et évalue les propriétés foncières. Il établit les plans, bornages et divisions de terrains, garantissant la précision des limites de propriété.</p>
+                <a href="#">Voir les géomètres →</a>
+            </div>
+            <div class="type-card">
+                <h4>Expert immobilier</h4>
+                <p>L'expert immobilier évalue la valeur des biens immobiliers pour les ventes, successions, divorces ou assurances. Il fournit des expertises précises et objectives du marché.</p>
+                <a href="#">Voir les experts →</a>
+            </div>
+        </div>
+
+        <!-- Tous les partenaires -->
+        <h2>Tous les partenaires</h2>
+        <div class="partners-grid" id="allPartners">
+            <div class="partner-card" data-type="huissier" data-name="Claire Dubois" data-city="Toulouse" data-phone="+33 6 12 34 56 78" data-email="claire.dubois@huissier.fr">
+                <div class="partner-header">
+                    <!-- Partner photo removed for privacy - avatar initials used instead -->
+                    <div class="avatar" aria-hidden="true"></div>
+                    <div>
+                        <h4>Me Claire Dubois</h4>
+                        <p class="partner-role">Huissier de justice</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.5</p>
+                    </div>
+                </div>
+                <p class="partner-details"><i class="fas fa-map-marker-alt"></i> 12 Place du Capitole, 31000 Toulouse</p>
+                <p class="partner-details"><i class="fas fa-phone"></i> +33 6 12 34 56 78</p>
+                <div class="partner-definition">
+                    <p><strong>Huissier de justice :</strong> Officier ministériel chargé de l'exécution des décisions de justice, des constats et significations en matière immobilière.</p>
+                </div>
+                <div class="partner-actions">
+                    <button class="contact-btn">Contacter</button>
+                </div>
+            </div>
+
+            <div class="partner-card" data-type="expert" data-name="Julie Petit" data-city="Montpellier" data-phone="+33 4 91 23 45 67" data-email="julie.petit@expertimmo.fr">
+                <div class="partner-header">
+                    <!-- Partner photo removed for privacy - avatar initials used instead -->
+                    <div class="avatar" aria-hidden="true"></div>
+                    <div>
+                        <h4>Julie Petit</h4>
+                        <p class="partner-role">Expert immobilier</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.7</p>
+                    </div>
+                </div>
+                <p class="partner-details"><i class="fas fa-map-marker-alt"></i> 25 Rue Froch, 34000 Montpellier</p>
+                <p class="partner-details"><i class="fas fa-phone"></i> +33 4 91 23 45 67</p>
+                <div class="partner-definition">
+                    <p><strong>Expert immobilier :</strong> Professionnel qui évalue la valeur des biens immobiliers pour les transactions, successions, assurances et expertises judiciaires.</p>
+                </div>
+                <div class="partner-actions">
+                    <button class="contact-btn">Contacter</button>
+                </div>
+            </div>
+
+            <div class="partner-card" data-type="geometre" data-name="Marc Durand" data-city="Lyon" data-phone="+33 4 78 12 34 56" data-email="marc.durand@geometre.fr">
+                <div class="partner-header">
+                    <!-- Partner photo removed for privacy - avatar initials used instead -->
+                    <div class="avatar" aria-hidden="true"></div>
+                    <div>
+                        <h4>Marc Durand</h4>
+                        <p class="partner-role">Géomètre expert</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.6</p>
+                    </div>
+                </div>
+                <p class="partner-details"><i class="fas fa-map-marker-alt"></i> 45 Rue de la République, 69002 Lyon</p>
+                <p class="partner-details"><i class="fas fa-phone"></i> +33 4 78 12 34 56</p>
+                <div class="partner-definition">
+                    <p><strong>Géomètre expert :</strong> Spécialiste de la mesure et de la délimitation des propriétés foncières, il établit les plans de bornage et divisions de terrains.</p>
+                </div>
+                <div class="partner-actions">
+                    <button class="contact-btn">Contacter</button>
+                </div>
+            </div>
+
+            <div class="partner-card" data-type="notaire" data-name="Sophie Martin" data-city="Nice" data-phone="+33 4 93 12 34 56" data-email="sophie.martin@notaires.fr">
+                <div class="partner-header">
+                    <!-- Partner photo removed for privacy - avatar initials used instead -->
+                    <div class="avatar" aria-hidden="true"></div>
+                    <div>
+                        <h4>Me Sophie Martin</h4>
+                        <p class="partner-role">Notaire</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.8</p>
+                    </div>
+                </div>
+                <p class="partner-details"><i class="fas fa-map-marker-alt"></i> 18 Promenade des Anglais, 06000 Nice</p>
+                <p class="partner-details"><i class="fas fa-phone"></i> +33 4 93 12 34 56</p>
+                <div class="partner-definition">
+                    <p><strong>Notaire :</strong> Officier public qui authentifie les actes, conseille les parties et garantit la sécurité juridique des transactions immobilières.</p>
+                </div>
+                <div class="partner-actions">
+                    <button class="contact-btn">Contacter</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pourquoi faire appel? -->
+        <div class="why-section">
+            <!-- Fixed image path to use placeholder -->
+            <img src="img/image 18.png" alt="Pourquoi faire appel">
+            <div>
+                <h3>Pourquoi faire appel à nos partenaires ?</h3>
+                <ul>
+                    <li>Expertise et conseils personnalisés</li>
+                    <li>Sécurité juridique des transactions</li>
+                    <li>Accompagnement dans les démarches administratives</li>
+                    <li>Solutions adaptées à votre situation</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Added JavaScript for search and filter functionality -->
+    <script src="script.js"></script>
+
+    <!-- Modal for partner details -->
+    <div class="modal-overlay" id="partnerModal">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="close-btn" id="modalClose" aria-label="Fermer">&times;</button>
+            <div class="modal-header">
+                <div id="modalAvatar" class="avatar avatar-lg" aria-hidden="true"></div>
+                <div>
+                    <h3 id="modalTitle">Nom partenaire</h3>
+                    <p id="modalRole" class="partner-role">Rôle</p>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-row"><i class="fas fa-envelope"></i> <strong>Email:</strong> <a href="#" id="modalEmail">--</a></div>
+                <div class="modal-row"><i class="fas fa-phone"></i> <strong>Téléphone:</strong> <a href="#" id="modalPhone">--</a></div>
+                <div class="modal-row"><i class="fas fa-map-marker-alt"></i> <strong>Localisation:</strong> <span id="modalLocation">--</span></div>
+                <div class="modal-actions" style="margin-top:12px; display:flex; gap:10px;">
+                    <a id="modalEmailBtn" class="contact-btn" href="#"><i class="fas fa-paper-plane"></i> Envoyer un email</a>
+                    <a id="modalCallBtn" class="profile-btn" href="#"><i class="fas fa-phone"></i> Appeler</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
